@@ -1,0 +1,10 @@
+name: ara3492
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Companion Planting Sowing Calendar — turns a sowing day for companion pairs into germination, harvest and succession dates (ARA 3492, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3492:
+    main: src/main.cr
