@@ -1,0 +1,33 @@
+{
+ "n": 3492,
+ "name": "Companion Planting Sowing Calendar",
+ "function": "turns a sowing day for companion pairs into germination, harvest and succession dates",
+ "palette": "#c084fc",
+ "layout": "dial",
+ "port": 34920,
+ "defaults": [
+  60.0,
+  8.0,
+  60.0,
+  14.0
+ ],
+ "result": [
+  68.0,
+  120.0,
+  74.0,
+  52.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"66\" r=\"24\" fill=\"#c084fc\"/><circle cx=\"80\" cy=\"52\" r=\"18\" fill=\"#c084fc\" opacity=\".65\"/><path d=\"M42 90 V106 M80 70 V106\" stroke=\"#4ade80\" stroke-width=\"6\"/></svg>"
+}
